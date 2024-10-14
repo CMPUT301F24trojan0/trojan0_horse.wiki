@@ -2,7 +2,7 @@
 
 |Responsibilities|Collaborators|
 |------------|------|
-|Initial sign up of entrants and organisers|Profile, FacilityProfile|
+|initial sign up of entrants and organisers|Profile, FacilityProfile|
 |allows entrants to sign up for events|Profile, Event, QR|
 |allows facilities to create events|Event, FacilityEventsAdapter, WaitlistAdapter, QR|
 |does random sampling for waitlisted people|Event, WaitlistAdapter|
