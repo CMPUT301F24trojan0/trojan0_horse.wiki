@@ -1,3 +1,5 @@
+### Profile
+
 |Responsibilities|Collaborators|
 |------------|------|
 |stores basic entrant details like name, email, phone and profile picture||
