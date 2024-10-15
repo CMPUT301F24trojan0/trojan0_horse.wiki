@@ -49,3 +49,19 @@
 |Responsibilities|Collaborators|
 |------------|------|
 |contain a dynamic list of all events ever published in the app|Event|
+
+### FacilityProfile
+
+|Responsibilities|Collaborators|
+|------------|------|
+|name and managing events|Event|
+|collects events organizer has put up|EventAdapter|
+|can see all the entrants signed up for their events|FacilityEventsAdapter|
+|Can display all the event posters|Image|
+
+### FacilityEventsAdapter
+
+|Responsibilities|Collaborators|
+|------------|------|
+|contains a dynamic list of all the events organized by a facility|EventAdapter|
+|takes in FacilityProfile as an argument and returns all the events they've organized|FacilityProfile|
