@@ -65,3 +65,34 @@
 |------------|------|
 |contains a dynamic list of all the events organized by a facility|EventAdapter|
 |takes in FacilityProfile as an argument and returns all the events they've organized|FacilityProfile|
+
+### SignedUpEventsAdapter
+
+|Responsibilities|Collaborators|
+|------------|------|
+|contains a dynamic list of all the events an entrant signed up for |EventAdapter|
+|takes in Profile as an argument and returns all the events they've signed |Profile|
+
+### WaitlistAdapter
+
+|Responsibilities|Collaborators|
+|------------|------|
+|The objects the Waitlist consists of is a Profile |Profile|
+|A dynamic list of profiles, is the parent class in the inheritance relationship| ProfileAdapter|
+|Stores profile picture| Image|
+
+### QR
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Each Event as an associated QR code stored with it |Event|
+
+
+### Notifications
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Organizers can choose to get or halt notifications for the event|FacilityProfile|
+|Entrant gets to enable or disable pop-up fragments |Profile|
+
+
