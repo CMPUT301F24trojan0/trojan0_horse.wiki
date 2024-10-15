@@ -34,3 +34,18 @@
 |Responsibilities|Collaborators|
 |------------|------|
 |stores a dynamic list of all images/ photos for admin|Image|
+
+### Event
+
+|Responsibilities|Collaborators|
+|------------|------|
+|stores organizers facility profile, geolocation and event description|FacilityProfile|
+|stores organizers event poster|Image|
+|stores names of user in waitlist for each event|WaitlistAdapter|
+|calls QR class for generation and association|QR|
+
+### EventAdapter
+
+|Responsibilities|Collaborators|
+|------------|------|
+|contain a dynamic list of all events ever published in the app|Event|
