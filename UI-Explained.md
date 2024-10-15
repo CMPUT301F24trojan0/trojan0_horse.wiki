@@ -6,6 +6,5 @@
 ## Entrant
 ![CMPUT301F24trojan0_UI_explained-Page-2 drawio](https://github.com/user-attachments/assets/ad9b28bb-3830-4ef5-a393-857408559768)
 
-
 ## Organizer
 ![CMPUT301F24trojan0_UI_explained-Page-3 drawio](https://github.com/user-attachments/assets/43b68ccd-4608-49b6-aff7-689e5bddaa29)
