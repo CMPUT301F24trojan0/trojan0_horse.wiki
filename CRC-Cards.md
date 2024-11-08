@@ -1,98 +1,209 @@
-### MainActivity
+### ProfileAdapter
 
 |Responsibilities|Collaborators|
 |------------|------|
-|initial sign up of entrants and organisers|Profile, FacilityProfile|
-|allows entrants to sign up for events|Profile, Event, QR|
-|allows facilities to create events|Event, FacilityEventsAdapter, WaitlistAdapter, QR|
-|does random sampling for waitlisted people|Event, WaitlistAdapter|
+|Display profiles in a list|Profile, BrowseProfileAdmin|
+|Handle profile selection for further actions|Profile, BrowseProfileAdmin|
+
 
 ### Profile
 
 |Responsibilities|Collaborators|
 |------------|------|
-|stores basic entrant details||
-|connect profile to respective image, allows for edits|Image|
-|collects events signed up for|Event, SignedUpEventsAdapter|
-|enable/disable notifications|Notifications|
+|Manage profile information (name, profile image)|ProfileAdapter, RemoveProfileFragment|
 
-### ProfileAdapter
+
+### RemoveProfileFragment
 
 |Responsibilities|Collaborators|
 |------------|------|
-|stores a dynamic list of all profiles|Profile, Image|
+|Confirm profile removal|Profile, RemoveProfileDialogListener|
 
-### Image
 
-|Responsibilities|Collaborators|
-|------------|------|
-|accepts profile picture and poster from gallery|Profile|
-|connects it to entrant/event and allows for edits|Profile, Event|
-
-### ImageAdapter
+### BrowseProfileAdmin
 
 |Responsibilities|Collaborators|
 |------------|------|
-|stores a dynamic list of all images/ photos for admin|Image|
+|Display profile list and manage admin actions|ProfileAdapter, Profile, FirebaseFirestore|
+
+
+
+### FirebaseFirestore
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Store and retrieve profile data|Profile, BrowseProfileAdmin, ImageAdapter|
+
+### EventArrayAdapter
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Display events in a list|Event, EventActivity|
+|Handle event selection for details|Event, EventActivity|
+
+### EventActivity
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Display and manage event information|EventArrayAdapter, FirebaseFirestore, Event|
 
 ### Event
 
 |Responsibilities|Collaborators|
 |------------|------|
-|stores organizers facility profile, geolocation and event description|FacilityProfile|
-|stores organizers event poster|Image|
-|stores names of user in waitlist for each event|WaitlistAdapter|
-|calls QR class for generation and association|QR|
+|Store event details (name, time, image)|EventArrayAdapter, DeleteEventFragment|
 
-### EventAdapter
+
+### DeleteEventFragment
 
 |Responsibilities|Collaborators|
 |------------|------|
-|contain a dynamic list of all events ever published in the app|Event|
+|Confirm event deletion|DeleteEventDialogListener, Event|
 
-### FacilityProfile
 
-|Responsibilities|Collaborators|
-|------------|------|
-|name and managing events|Event|
-|collects events organizer has put up|EventAdapter|
-|can see all the entrants signed up for their events|FacilityEventsAdapter|
-|Can display all the event posters|Image|
-
-### FacilityEventsAdapter
+### FacilityArrayAdapter
 
 |Responsibilities|Collaborators|
 |------------|------|
-|contains a dynamic list of all the events organized by a facility|EventAdapter|
-|takes in FacilityProfile as an argument and returns all the events they've organized|FacilityProfile|
+|Display facilities in a list |Facility, FacilityActivity|
 
-### SignedUpEventsAdapter
+
+### FacilityActivity
 
 |Responsibilities|Collaborators|
 |------------|------|
-|contains a dynamic list of all the events an entrant signed up for |EventAdapter|
-|takes in Profile as an argument and returns all the events they've signed |Profile|
+|Display and manage facility information |FacilityArrayAdapter, FirebaseFirestore|
+
+
+### Facility
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Manage facility information (name, address) |FacilityArrayAdapter, DeleteFacilityFragment|
+
+
+### DeleteFacilityFragment
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Confirm facility deletion|Facility, DeleteFacilityDialogListener|
+
+
+### OrganizerPageActivity
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Display organizer page and manage actions|FirebaseFirestore, EditFacilityFragment|
+|Fetch and display organizer's events|FirebaseFirestore, Event|
+
+
+
+### EditFacilityFragment
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Update facility name|OrganizerPageActivity, OnFacilityNameUpdatedListener|
+
+
+
+### Organizer
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Store organizer information (facility name, events)|OrganizerPageActivity, FirebaseFirestore|
+
+
+
+### OrganizerSignUpActivity
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Sign up and create organizer profile|FirebaseFirestore, Organizer|
+|Save organizer information to Firestore|FirebaseFirestore, Organizer|
+
+
+
+### EventDetailActivity
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Display event details, including QR code|Event, FirebaseFirestore|
+
+
+### EventListActivity
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Display a list of available events|Event, FirebaseFirestore|
+
+
+
+### HandleEXIF
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Manage EXIF data and handle image rotation||
+
+
+
+### ImageGenerator
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Generate user-specific images (e.g., avatars)||
+
+
+### JoinWaitlist
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Display event details and handle waitlist joining|Event, JoinWaitlistFragment, FirebaseFirestore|
+
+
+### JoinWaitlistFragment
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Allow user to confirm waitlist joining|Profile, JoinWaitlist|
+
+
+
+### StatusFragment
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Show and manage event invitation status|Event, JoinWaitlist, FirebaseFirestore|
+
+
+
+### UserSignUpActivity
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Register new user, save user profile|FirebaseFirestore, Profile|
+
+
+
+### ViewEvents
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Display and manage user-specific events|EventAdapter, StatusFragment, FirebaseFirestore|
+
+
+
+### ViewProfile
+
+|Responsibilities|Collaborators|
+|------------|------|
+|Display user profile and allow profile updates|FirebaseFirestore, Profile|
+
+
 
 ### WaitlistAdapter
 
 |Responsibilities|Collaborators|
 |------------|------|
-|The objects the Waitlist consists of is a Profile |Profile|
-|A dynamic list of profiles, is the parent class in the inheritance relationship| ProfileAdapter|
-|Stores profile picture| Image|
-
-### QR
-
-|Responsibilities|Collaborators|
-|------------|------|
-|Each Event as an associated QR code stored with it |Event|
-
-
-### Notifications
-
-|Responsibilities|Collaborators|
-|------------|------|
-|Organizers can choose to get or halt notifications for the event|FacilityProfile|
-|Entrant gets to enable or disable pop-up fragments |Profile|
+|Display users on the waitlist|Profile, JoinWaitlist|
 
 
