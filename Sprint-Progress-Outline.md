@@ -1,6 +1,7 @@
 |Sprint No.|Sprint Date|Work Completed/Assigned|
 |----------|----------|------------------------|
-|1|Tuesday, 22nd October 2024|Jacob and Vivaan - XML code for halfway-checkpoint Organizer User stories\nGurleen and Farza - XML code for halfway-checkpoint Admin User stories|
+|1|Tuesday, 22nd October 2024|Jacob and Vivaan - XML code for halfway-checkpoint Organizer User stories
+Gurleen and Farza - XML code for halfway-checkpoint Admin User stories|
 
 Vishal and Charvi - XML code for halfway-checkpoint for Entrant User stories. 
 
