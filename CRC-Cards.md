@@ -257,7 +257,7 @@
 |Notify users of changes to the event poster.|Firebase Firestore, Notification|
 
 
-###ViewFinalEntrantsEventActivity
+### ViewFinalEntrantsEventActivity
 
 |Responsibilities|Collaborators|
 |------------|------|
