@@ -7,3 +7,6 @@
 | 5          | Tuesday, 19th November 2024  | Demoed our Project Part 3 in the lab<br><br>Discussed plans for improvements on the next Part, such as implementing the navBar & Unit Testing |
 | 6          | Wednesday, 20th November 2024  |We met and assigned user stories to be working on for the next week, Jacob : handling ability to limit waitlist entrants, ability to leave waitlist, and ability to see list of cancelled entrants <br><br> Farza: assigned the following user stories to myself: US 02.05.02, US 02.06.01, US 01.05.01, US 01.04.03 <br><br> Gurleen/Charvi/Vishal: Assigned user stories to myself|
 | 7          | Tuesday, 26th November 2024  | Discussed our progress with TA and how to fix certain issues<br><br>Further distributed which tasks belong to who |
+| 8          | Saturday, 30th November 2024  | Charvi and Vivaan met up to merge his code and fix and revisions needed |
+| 9          | Sunday, 1st December 2024  | Charvi, Gurleen and Farza met to merge their code <br><br> Vivaan/Gurleen/Vishal met to discuss unit testing and how to implement it|
+| 10          | Monday, 2nd December 2024  | Everyone met throughout the day to merge final changes and to discuss progress <br><br> Met to go over the flow of the app and debug any final changes |
